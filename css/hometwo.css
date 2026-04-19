@@ -1,0 +1,633 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+  --main-color: #00b207;
+  --soft-green: #84d187;
+  --dark-green: #2c742f;
+  --black-color: #000;
+  --white-color: #fff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* text-decoration: none; */
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========================= hometwo header =============== */
+.hometwo-header {
+  width: 100vw;
+  height: auto;
+}
+.hometwo-first-row {
+  width: 100%;
+  height: 45px;
+  background-color: #edf2ee;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 10vw;
+}
+.hometwo-first-row p {
+  font-size: 12px;
+  color: #2b572e;
+}
+.hometwo-first-row p a {
+  text-decoration: none;
+  color: #2b572e;
+}
+.hometwo-first-row ul {
+  display: flex;
+  gap: 0 1.5em;
+  list-style: none;
+}
+.hometwo-first-row ul li a {
+  text-decoration: none;
+  color: #2b572e;
+  font-size: 12px !important;
+}
+/* hometow nav start */
+.home-two-nav {
+  height: 80px;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding-inline: 10vw;
+  /* border: 1px solid #000; */
+}
+.home-two-nav > ul {
+  display: flex;
+  gap: 0 1.5em;
+  list-style: none;
+}
+.home-two-nav > ul li a {
+  text-decoration: none;
+  color: #808080;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+.home-two-nav > ul li a:hover {
+  color: #1a1a1a;
+}
+.hometwo-logo {
+  align-content: center;
+}
+.hometwo-logo a {
+  text-decoration: none;
+  color: #002603;
+  font-size: 1.5em;
+  display: flex;
+  gap: 0 0.3em;
+  margin: 0 !important;
+}
+.hometwo-nav-icons ul {
+  display: flex;
+  gap: 0 1em;
+  list-style: none;
+}
+.hometwo-nav-icons ul li a {
+  text-decoration: none;
+  color: #1a1a1a;
+}
+.hometwo-nav-icons ul li a i {
+  font-size: 1.5em;
+}
+/* ============================ end of the hometwo header ================ */
+
+/* ======================= start of the hometwo-hero-section ===================  */
+.hometwo-hero-section {
+  width: 100vw;
+  height: 100vh;
+  /* border: 1px solid #000; */
+  background-color: #f2f2f2;
+  align-content: center;
+}
+.hometwo-hero-section-row {
+  width: 80vw;
+  height: auto;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: center;
+  align-items: center;
+  gap: 0 20px;
+}
+.hometwo-hero-section-col {
+  flex: 1 1 250px;
+}
+.hometwo-hero-section-col img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.home-col2 {
+  padding: 1em 0 0 0;
+}
+.home-col2 h4,
+h3,
+p,
+h1 {
+  margin-bottom: 0 0 0.5em 0 !important;
+}
+.home-col2 h4 {
+  font-size: 1em;
+  color: #00b207;
+  margin: 0 0 0.3em 0;
+}
+.home-col2 h1 {
+  font-size: 48px;
+  margin: 0 0 0.3em 0 !important;
+}
+.home-col2 h3 {
+  color: #000;
+  margin: 0 0 0.3em 0;
+}
+.home-col2 h3 a {
+  color: #ff8a00;
+  text-decoration: none;
+}
+.hometwo-hero-section p {
+  font-size: 15px;
+  color: #808080;
+  margin: 1em 0;
+}
+.hometwo-hero-btn {
+  margin: 2em 0 0 0;
+}
+.hometwo-hero-btn a {
+  text-decoration: none;
+  background-color: #00b207;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+/* ============================== end of the hometow-sero-section =====================  */
+
+/* ========================= start of the hometwo transport section ==================  */
+.hometwo-transport {
+  width: 100vw;
+  height: 250px;
+  /* border: 1px solid #000; */
+}
+.hometwo-transport-row {
+  width: 80vw;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.hometwo-transport-col {
+  flex: 1 1 250px;
+  height: 250px;
+  /* border: 1px solid #000; */
+  text-align: center;
+  align-content: center;
+  line-height: 1.2;
+  transition: all 0.3s ease-in-out;
+}
+.hometwo-transport-col:hover {
+  border-bottom: 2px solid #00b207;
+}
+.hometwo-transport-col:hover i {
+  background-color: #00b207;
+  color: #fff;
+}
+.hometwo-transport-col > i {
+  font-size: 2em;
+  padding: 15px;
+  background-color: #f2f2f2;
+  color: #00b207;
+  border-radius: 50%;
+}
+.hometwo-transport-col h1 {
+  font-size: 1em;
+  margin: 1em 0 1em 0;
+}
+.hometwo-transport-col p {
+  color: #808080;
+}
+/* ================================= end of the hometwo transport section =================  */
+
+/* ================== hometwo-product section =========  */
+.hometwo-product-section {
+  width: 100vw;
+  height: 80vh;
+  /* border: 1px solid #000; */
+  margin: 5em 0 0 0;
+}
+.hometwo-product-section-row {
+  width: 80vw;
+  margin: 0 auto;
+}
+.hometwo-product-section-sub-title {
+  width: 100%;
+  height: 10vh;
+}
+.hometwo-product-section-sub-title h1 {
+  font-size: 2em;
+  color: #000;
+}
+.hometwo-product-inner-row {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.hometwo-product-section-col {
+  flex: 1 1 200px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  padding: 5px;
+}
+.hometwo-row-inner-col-hover-icons {
+  position: absolute;
+  top: 0;
+  right: -100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: all 0.3s ease;
+}
+.hometwo-product-section-col:hover {
+  border: 1px solid #00b207;
+}
+.hometwo-product-section-col:hover .hometwo-row-inner-col-hover-icons {
+  right: 1em;
+}
+.hometwo-row-inner-col-hover-icons a {
+  text-decoration: none;
+  background-color: #f2f2f2;
+  color: #00b207;
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease-in-out;
+}
+.hometwo-row-inner-col-hover-icons a:hover {
+  background-color: #00b207;
+  color: #fff;
+}
+.hometwo-product-section-col > img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.hometwo-product-section-col h2 {
+  font-size: 1em !important;
+  color: #4d4d4d;
+  margin: 0 0 0.5em 0 !important;
+}
+.hometwo-price-bag {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 5px 0;
+}
+.hometwo-price-bag a {
+  text-decoration: none;
+  margin: 0 !important;
+  transition: all 1s ease-in-out;
+}
+.hometwo-price-bag a:nth-child(1) {
+  color: #1a1a1a;
+}
+.hometwo-price-bag a:nth-child(2) i {
+  padding: 12px;
+  background-color: #f2f2f2;
+  color: #00b207;
+  border-radius: 50%;
+  transition: all 1s ease-in-out;
+}
+.hometwo-price-bag a:nth-child(2) i:hover {
+  background-color: #00b207;
+  color: #fff;
+}
+.hometwo-product-stars a {
+  text-decoration: none;
+  color: #ff8a00;
+}
+/* ===================== end of the hometwo-product design ========= */
+
+/* ================= started of the trusted organic section ============ */
+.trusted-organic {
+  width: 100vw;
+  height: 100vh;
+  /* border: 1px solid #000; */
+  align-content: center;
+}
+.trusted-organic-row {
+  width: 80vw;
+  height: 90vh;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.trusted-organic-col {
+  flex: 1 1 400px;
+}
+.trusted-col1 {
+  display: flex;
+  gap: 0 0.5em;
+  /* padding: 2em 0 0 0; */
+}
+.trusted-organic-col-child {
+  flex: 1 1 100px;
+}
+.trusted-organic-col-child:nth-child(2) {
+  flex-grow: 2;
+}
+.trusted-organic-col-child img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.trusted-container-icons {
+  display: flex;
+  gap: 0 0.5em;
+}
+.trusted-container-icons > i {
+  color: #00b207;
+  font-size: 1.5em;
+}
+.trusted-container-icons h2 {
+  font-size: 1em;
+  margin: 0.3em 0 0 0 !important;
+}
+.trusted-col2 > h1 {
+  font-size: 2.7em;
+  color: #1a1a1a;
+  margin: 0 !important;
+}
+.trusted-col2 p {
+  padding-inline: 1.5em 0;
+  margin: 0.5em 0;
+}
+.trusted-organic-btn {
+  margin: 2em 0 0 0;
+}
+.trusted-organic-btn a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: #00b207;
+  color: #fff;
+  font-size: 14px;
+}
+/* ================= end of the trusted organic section =============== */
+
+/* ====================== hometwo-counter-section ============= */
+.hometwo-counter-section {
+  width: 100vw;
+  height: 40vh;
+  background-image: url(../Images/home-two-page/BG.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  display: grid;
+  place-items: center;
+}
+.hometwo-counter-section-row {
+  width: 80vw;
+  height: auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.hometwo-counter-section-row-hover-col {
+  flex: 1 1 200px;
+  /* border: 1px solid #fff; */
+  text-align: center;
+  align-content: center;
+  padding: 25px 8px;
+  backdrop-filter: blur(100px) brightness(200%);
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(0.2);
+  transform: scale(1.1);
+}
+.hometwo-counter-section-row-hover-col h1 {
+  font-size: 2em;
+  color: #00b207;
+}
+.hometwo-counter-section-row-hover-col h2 {
+  font-size: 1em;
+  color: #ffffff;
+  font-weight: 300;
+}
+/* ======================== end of the hometwo-counter-section */
+
+/* ================= hometwo-news-time section ============================= */
+.hometwo-news-time {
+  width: 100vw;
+  height: 80vh;
+  /* border: 1px solid #000;
+  margin: 5em auto; */
+}
+.hometwo-news-time-row {
+  width: 80vw;
+  height: 100%;
+  margin: 0 auto;
+  /* border: 1px solid #000; */
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 2em;
+}
+.hometwo-news-time-col {
+  flex: 1 1 300px;
+  /* border: 1px solid #000; */
+  height: 60%;
+  border-radius: 10px;
+}
+.hometwo-news-time-col:nth-child(1) {
+  background-image: url("../Images/home-two-page/Image2.png");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: contain;
+  padding: 4.5em 1em 1em 1em;
+}
+.hometwo-news-time-col:nth-child(1) h4 {
+  font-size: 1em;
+  color: #fff;
+  font-weight: normal;
+}
+.hometwo-news-time-col:nth-child(1) h1 {
+  font-size: 2em;
+  color: #fff;
+  margin: 0 0 0.2em 0 !important;
+}
+.hometwo-news-time-col:nth-child(1) p {
+  font-size: 1em;
+  color: #e4dede;
+  margin: 0.5em 0 0 0;
+}
+.hometwo-news-time-col:nth-child(1) p a {
+  text-decoration: none;
+  background-color: #ff8a00;
+  color: #fff;
+  padding: 8px 5px;
+  border-radius: 5px;
+}
+.hometwo-news-btn {
+  margin: 1.7em 0 0 0;
+}
+.hometwo-news-btn a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background-color: #00b207;
+  color: #fff;
+}
+.hometwo-news-time-col:nth-child(2) {
+  background-image: url("../Images/home-two-page/Image3.png");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: contain;
+  padding: 4.5em 1em 1em 1em;
+}
+.hometwo-news-time-col:nth-child(2) h3 {
+  font-size: 1em;
+  font-weight: normal;
+  color: #fff;
+}
+.hometwo-news-time-col:nth-child(2) h3 + h1 {
+  font-size: 2em;
+  color: #fff;
+  margin: 0 !important;
+}
+.hometwo-news-col-time {
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 0 14em;
+  margin: 0.5em 0 0 0;
+}
+.hometwo-news-col-time h1 {
+  margin: 0 0 0.3em 0;
+  color: #fff;
+  font-weight: normal;
+}
+.hometwo-news-col-time-child > p {
+  font-weight: bold;
+}
+.hometwo-news-col-time p {
+  color: #fff;
+}
+/* =========================== end of the hometwo-news-time section */
+
+/* ======================== start of the contact information ========= */
+.contact-information {
+  width: 100vw;
+  height: 60vh;
+}
+.contact-information-row {
+  width: 80vw;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 20px;
+}
+.contact-information-col {
+  flex: 1 1 300px;
+  height: 200px;
+}
+.contact-information-col:nth-child(1) {
+  display: flex;
+  flex-flow: wrap row;
+  gap: 0 10px;
+}
+.contact-information-col-child .contact-icons a {
+  text-decoration: none;
+  color: var(--main-color);
+  padding: 10px;
+  background-color: #f2f2f2;
+  border-radius: 50%;
+}
+.contact-information-col:nth-child(2) {
+  border: 2px solid #f2f2f2;
+  padding: 20px;
+}
+.contact-information-col-child {
+  flex: 1 1 100px;
+  border: 2px solid #f2f2f2;
+  padding: 20px;
+  align-content: center;
+}
+.contact-information-col-child:nth-child(1) h1 {
+  margin: 2em 0 0.5em 0 !important;
+  font-size: 12px;
+}
+.contact-information-col-child:nth-child(2) h1 {
+  margin: 0 !important;
+}
+.contact-information-col-child h3 {
+  color: #000;
+  margin: 2em 0 0 0 !important;
+  font-size: 12px;
+}
+.contact-information-col-child:nth-child(1) p {
+  font-size: 12px;
+  color: #666;
+}
+.contact-information-col-child:nth-child(2) h1 {
+  color: #00b207;
+  font-size: 1em;
+  margin: 0.3em 0 0 0 !important;
+}
+
+.contact-icons .last-child-mail {
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: #f2f2f2;
+  color: #00b207;
+}
+.contact-information-col:nth-child(2) {
+  align-content: center;
+}
+.hometwo-subs-btn {
+  border: 1px solid #888;
+  height: 50px;
+  align-content: center;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0 30px 30px 0;
+}
+.hometwo-subs-btn input {
+  padding: 0 0 0 2em;
+  border: none;
+  outline: none;
+}
+.hometwo-subs-btn a {
+  padding: 15px 30px;
+  background-color: #00b207;
+  color: #fff;
+  text-decoration: none;
+  margin: 0 !important;
+  align-content: center;
+  border-radius: 30px;
+}
+/* ======================== end of the contact information section */
